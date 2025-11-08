@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://xmlns.jcp.org/xml/ns/javaee" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd" id="WebApp_ID" version="4.0">
+  <display-name>3riProject</display-name>
+  <welcome-file-list>
+    <welcome-file>login.jsp</welcome-file>
+   
+  </welcome-file-list>
+  <context-param>
+  
+
+<param-name>user</param-name>
+<param-value>Admin</param-value>
+</context-param>
+
+ 
+<context-param>
+<param-name>URL</param-name>
+<param-value>jdbc:mysql://localhost:3306/3RI3</param-value>
+</context-param>
+
+
+<context-param>
+<param-name>user</param-name>
+<param-value>root</param-value>
+</context-param>
+
+
+<context-param>
+<param-name>pass</param-name>
+<param-value>Rahul@2225</param-value>
+</context-param>
+
+
+<context-param>
+<param-name>DB_DRIVERCLASS</param-name>
+<param-value>com.mysql.cj.jdbc.Driver </param-value>
+</context-param>
+
+
+<servlet>
+    <servlet-name>LoginServlet</servlet-name>
+    <servlet-class>pck.LoginServlet</servlet-class>
+</servlet>
+
+
+<servlet-mapping>
+    <servlet-name>LoginServlet</servlet-name>
+    <url-pattern>/LoginServlet</url-pattern>
+ </servlet-mapping>
+
+
+<servlet>
+    <servlet-name>AddStudentServlet</servlet-name>
+    <servlet-class>pck.AddStudentServlet</servlet-class>
+</servlet>
+
+
+<servlet-mapping>
+    <servlet-name>AddStudentServlet</servlet-name>
+    <url-pattern>/AddStudentController</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>ViewStudentServlet</servlet-name>
+    <servlet-class>pck.ViewStudentServlet</servlet-class>
+</servlet>
+
+
+<servlet-mapping>
+    <servlet-name>ViewStudentServlet</servlet-name>
+    <url-pattern>/ViewStudentServlet</url-pattern>
+</servlet-mapping>
+
+<!-- Edit Student -->
+    <servlet>
+    <servlet-name>EditServlet</servlet-name>
+    <servlet-class>pck.EditServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>EditServlet</servlet-name>
+    <url-pattern>/EditServlet</url-pattern>
+</servlet-mapping>
+
+    <!-- Update Student -->
+    <servlet>
+        <servlet-name>UpdateServlet</servlet-name>
+        <servlet-class>pck.UpdateServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UpdateServlet</servlet-name>
+        <url-pattern>/UpdateServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- Delete Student -->
+    <servlet>
+    <servlet-name>DeleteServlet</servlet-name>
+    <servlet-class>pck.DeleteServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>DeleteServlet</servlet-name>
+    <url-pattern>/DeleteServlet</url-pattern>
+</servlet-mapping>
+
+
+<!-- Add employee -->
+<servlet>
+    <servlet-name>AddEmployeeServlet</servlet-name>
+    <servlet-class>pck.AddEmployeeServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>AddEmployeeServlet</servlet-name>
+    <url-pattern>/AddEmployeeController</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>ViewEmployeeServlet</servlet-name>
+    <servlet-class>pck.ViewEmployeeServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>ViewEmployeeServlet</servlet-name>
+    <url-pattern>/ViewEmployeeServlet</url-pattern>
+</servlet-mapping>
+
+
+<!-- delete employee -->
+<servlet>
+    <servlet-name>DeleteEmployeeServlet</servlet-name>
+    <servlet-class>pck.DeleteEmployeeServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>DeleteEmployeeServlet</servlet-name>
+    <url-pattern>/DeleteEmployeeServlet</url-pattern>
+</servlet-mapping>
+
+<!-- Course Servlets -->
+<servlet>
+    <servlet-name>AddCourseServlet</servlet-name>
+    <servlet-class>pck.AddCourseServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>AddCourseServlet</servlet-name>
+    <url-pattern>/AddCourseServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>ViewCourseServlet</servlet-name>
+    <servlet-class>pck.ViewCourseServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>ViewCourseServlet</servlet-name>
+    <url-pattern>/ViewCourseServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>EditCourseServlet</servlet-name>
+    <servlet-class>pck.EditCourseServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>EditCourseServlet</servlet-name>
+    <url-pattern>/EditCourseServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>UpdateCourseServlet</servlet-name>
+    <servlet-class>pck.UpdateCourseServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>UpdateCourseServlet</servlet-name>
+    <url-pattern>/UpdateCourseServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>DeleteCourseServlet</servlet-name>
+    <servlet-class>pck.DeleteCourseServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>DeleteCourseServlet</servlet-name>
+    <url-pattern>/DeleteCourseServlet</url-pattern>
+</servlet-mapping>
+
+<!-- ========================= -->
+<!--     Module Servlets       -->
+<!-- ========================= -->
+
+<servlet>
+    <servlet-name>AddModuleServlet</servlet-name>
+    <servlet-class>pck.AddModuleServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>AddModuleServlet</servlet-name>
+    <url-pattern>/AddModuleServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>ViewModuleServlet</servlet-name>
+    <servlet-class>pck.ViewModuleServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>ViewModuleServlet</servlet-name>
+    <url-pattern>/ViewModuleServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>EditModuleServlet</servlet-name>
+    <servlet-class>pck.EditModuleServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>EditModuleServlet</servlet-name>
+    <url-pattern>/EditModuleServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>UpdateModuleServlet</servlet-name>
+    <servlet-class>pck.UpdateModuleServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>UpdateModuleServlet</servlet-name>
+    <url-pattern>/UpdateModuleServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>DeleteModuleServlet</servlet-name>
+    <servlet-class>pck.DeleteModuleServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>DeleteModuleServlet</servlet-name>
+    <url-pattern>/DeleteModuleServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>AddExamServlet</servlet-name>
+    <servlet-class>pck.AddExamServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>AddExamServlet</servlet-name>
+    <url-pattern>/exam</url-pattern>
+</servlet-mapping>
+
+<!-- View Exam -->
+<servlet>
+    <servlet-name>ViewExamServlet</servlet-name>
+    <servlet-class>pck.ViewExamServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>ViewExamServlet</servlet-name>
+    <url-pattern>/viewExam</url-pattern>
+</servlet-mapping>
+
+<!-- Edit single Exam (loads edit form) -->
+<servlet>
+    <servlet-name>EditExamServlet</servlet-name>
+    <servlet-class>pck.EditExamServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>EditExamServlet</servlet-name>
+    <url-pattern>/editExam</url-pattern>
+</servlet-mapping>
+
+<!-- Update Exam -->
+<servlet>
+    <servlet-name>UpdateExamServlet</servlet-name>
+    <servlet-class>pck.UpdateExamServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>UpdateExamServlet</servlet-name>
+    <url-pattern>/updateExam</url-pattern>
+</servlet-mapping>
+
+<!-- Delete Exam -->
+<servlet>
+    <servlet-name>DeleteExamServlet</servlet-name>
+    <servlet-class>pck.DeleteExamServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>DeleteExamServlet</servlet-name>
+    <url-pattern>/deleteExam</url-pattern>
+</servlet-mapping>
+
+
+<servlet>
+        <servlet-name>AddBatchServlet</servlet-name>
+        <servlet-class>pck.AddBatchServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>AddBatchServlet</servlet-name>
+        <url-pattern>/AddBatchServlet</url-pattern>
+    </servlet-mapping>
+
+    <!-- View Batch Servlet -->
+    <servlet>
+        <servlet-name>ViewBatchServlet</servlet-name>
+        <servlet-class>pck.ViewBatchServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>ViewBatchServlet</servlet-name>
+        <url-pattern>/viewbatch</url-pattern>
+    </servlet-mapping>
+
+    <!-- Edit Batch Servlet -->
+    <servlet>
+        <servlet-name>EditBatchServlet</servlet-name>
+        <servlet-class>pck.EditBatchServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>EditBatchServlet</servlet-name>
+        <url-pattern>/editBatch</url-pattern>
+    </servlet-mapping>
+
+    <!-- Update Batch Servlet -->
+    <servlet>
+        <servlet-name>UpdateBatchServlet</servlet-name>
+        <servlet-class>pck.UpdateBatchServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>UpdateBatchServlet</servlet-name>
+        <url-pattern>/UpdateBatch</url-pattern>
+    </servlet-mapping>
+
+    <!-- Delete Batch Servlet -->
+    <servlet>
+        <servlet-name>DeleteBatchServlet</servlet-name>
+        <servlet-class>pck.DeleteBatchServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DeleteBatchServlet</servlet-name>
+        <url-pattern>/deleteBatch</url-pattern>
+    </servlet-mapping>
+
+    <!-- Welcome file -->
+    <welcome-file-list>
+        <welcome-file>home.jsp</welcome-file>
+    </welcome-file-list>
+
+
+</web-app>
+
+
+
+
+
+
+
+
